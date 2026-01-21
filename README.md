@@ -1,1 +1,1 @@
-# full-stack-development-classes-in-pune-
+# full-stack-with-python-classes-in-pune-
